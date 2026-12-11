@@ -88,6 +88,18 @@ Supports sales planning, inventory management, and business decision-making.
 6. Project Outcome
 Successfully developed an end-to-end data processing pipeline using Databricks SDP and PySpark, following Medallion Architecture, and connected the processed data to an interactive Power BI dashboard for business analysis.
 
+7.impact
+
+Built an end-to-end ETL pipeline to extract, transform, and load pizza sales data for analytics and reporting.
+
+Automated data processing and transformation to improve data consistency and reliability.
+
+Developed an interactive Power BI dashboard to analyze sales trends, restaurant performance, pizza categories, sizes, and payment methods.
+
+Identified top-selling pizza types, peak sales months, and customer preferences through data-driven insights.
+
+Transformed raw sales data into actionable business insights to support better decision-making.
+
 
 
 
